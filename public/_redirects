@@ -1,0 +1,3 @@
+# SPA 回退：/verify/<凭证号> 等前端路由统一交给 index.html
+# Pages Functions（/api/*）优先匹配，不受此规则影响
+/*    /index.html   200

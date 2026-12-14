@@ -1,0 +1,4 @@
+# 复制为 .dev.vars 并填写自己的值（本地 wrangler dev 用，勿提交真实密钥）
+JWT_SECRET=<32字节以上随机字符串>
+ADMIN_CODE=<超级管理员兜底口令>
+TEACHER_CODE=<教师兜底口令>

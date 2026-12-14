@@ -1,0 +1,78 @@
+{
+  "id": "/?source=pwa",
+  "name": "易校 e 卡通",
+  "short_name": "e 卡通",
+  "description": "学生电子设备入校管理：活动报名、设备登记、家长知情同意书、特种设备凭证、审批出证与门岗核验。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#F3F4F7",
+  "theme_color": "#0F6CBD",
+  "lang": "zh-CN",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "扫码核验",
+      "short_name": "核验",
+      "description": "门岗扫二维码核验电子凭证",
+      "url": "/?to=verify",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "NFC 写卡",
+      "short_name": "写卡",
+      "description": "把电子凭证写入 NFC 标签",
+      "url": "/?to=nfc",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "个人中心",
+      "short_name": "我的",
+      "description": "查看资料与申报记录",
+      "url": "/?to=profile",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

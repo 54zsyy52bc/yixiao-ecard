@@ -1,0 +1,13 @@
+name = "yixiao-ecard"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yixiao-ecard"
+database_id = "fe6648c2-3f92-4b92-b593-55ac6073b74a"
+
+[vars]
+JWT_TTL = "86400000"
+VERIFY_BASE = ""

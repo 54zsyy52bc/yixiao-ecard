@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.dev.vars
+.wrangler/
+*.log
+
+# 凭据与本地截图（勿提交）
+ADMIN_CREDENTIALS.txt
+shots/
+*.local.env
+admin-init.sql
